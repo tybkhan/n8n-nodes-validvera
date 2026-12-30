@@ -1,0 +1,21 @@
+{
+  "node": "n8n-nodes-validvera.validVera",
+  "nodeVersion": "1.0",
+  "codexVersion": "1.0",
+  "categories": [
+    "Marketing",
+    "Sales"
+  ],
+  "resources": {
+    "credentialDocumentation": [
+      {
+        "url": "https://validvera.com"
+      }
+    ],
+    "primaryDocumentation": [
+      {
+        "url": "https://validvera.com"
+      }
+    ]
+  }
+}
