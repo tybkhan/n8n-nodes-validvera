@@ -1,4 +1,4 @@
-import type { INodeType, INodeTypeDescription } from 'n8n-workflow';
+import { NodeConnectionTypes, type INodeType, type INodeTypeDescription } from 'n8n-workflow';
 
 export class ValidVera implements INodeType {
 	description: INodeTypeDescription = {
@@ -10,8 +10,8 @@ export class ValidVera implements INodeType {
 		subtitle: '={{$parameter["operation"]}}',
 		description: 'Verify and find emails. Pay only for valid results, credits never expire.',
 		defaults: { name: 'ValidVera' },
-		inputs: ['main'],
-		outputs: ['main'],
+		inputs: [NodeConnectionTypes.Main],
+		outputs: [NodeConnectionTypes.Main],
 		usableAsTool: true,
 		credentials: [{ name: 'validVeraApi', required: true }],
 		requestDefaults: {
