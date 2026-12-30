@@ -1,0 +1,51 @@
+{
+  "name": "n8n-nodes-validvera",
+  "version": "0.1.0",
+  "description": "n8n community node for ValidVera: verify and find emails, pay only for valid results, credits never expire.",
+  "keywords": [
+    "n8n-community-node-package",
+    "email-verification",
+    "email-finder",
+    "validvera"
+  ],
+  "license": "MIT",
+  "homepage": "https://validvera.com",
+  "author": {
+    "name": "ValidVera",
+    "email": "support@validvera.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tybkhan/n8n-nodes-validvera.git"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && cp nodes/ValidVera/validvera.svg dist/nodes/ValidVera/ && cp credentials/validvera.svg dist/credentials/ && cp nodes/ValidVera/ValidVera.node.json dist/nodes/ValidVera/",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/ValidVeraApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ValidVera/ValidVera.node.js"
+    ]
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^0.23.0",
+    "eslint": "^9.39.5",
+    "n8n-workflow": "*",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
